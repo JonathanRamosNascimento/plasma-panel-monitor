@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="panelItems" type="String"><default>cpu,ram,gpu0,gpu1,net</default></entry>
+        <entry name="style" type="String"><default>bars</default></entry>
+        <entry name="showLabels" type="Bool"><default>true</default></entry>
+        <entry name="colorByLoad" type="Bool"><default>true</default></entry>
+        <entry name="intervalSeconds" type="Int"><default>2</default><min>1</min><max>10</max></entry>
+    </group>
+</kcfg>

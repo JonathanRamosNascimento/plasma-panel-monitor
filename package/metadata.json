@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Jonathan Ramos Nascimento" }],
+        "Category": "System Information",
+        "Description": "CPU, GPUs, memory, disk and network in your panel, your way",
+        "Description[pt_BR]": "CPU, GPUs, memória, disco e rede na barra, do jeito que você escolher",
+        "Icon": "utilities-system-monitor",
+        "Id": "io.github.jonathanramosnascimento.panelmonitor",
+        "License": "MIT",
+        "Name": "Panel Monitor",
+        "Version": "1.0.0",
+        "Website": "https://github.com/JonathanRamosNascimento/plasma-panel-monitor"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
